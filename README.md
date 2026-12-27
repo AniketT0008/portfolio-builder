@@ -2,7 +2,7 @@
 
 **Turn raw project artifacts into polished, professional outputs with AI.**
 
-**Hackathon-built project.**
+**Team hackathon project.** Our team used AI-generated code to build this prototype.
 
 Live app: [portfolio-builder-fawn.vercel.app](https://portfolio-builder-fawn.vercel.app)
 
